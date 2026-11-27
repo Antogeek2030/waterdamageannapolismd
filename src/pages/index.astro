@@ -1,0 +1,72 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { services } from '../data/services';
+const title = 'Water Damage Restoration Annapolis MD | Emergency Extraction & Drying';
+const description = 'Professional water damage restoration in Annapolis, MD. Emergency extraction, structural drying, mold remediation, and more. Call for rapid response.';
+const featured = services.slice(0, 6);
+const phone = '(410) 555-0188';
+const phoneLink = 'tel:+14105550188';
+---
+<BaseLayout title={title} description={description}>
+  <section class="hero">
+    <div class="container">
+      <h1>Water Damage Restoration in Annapolis, MD</h1>
+      <p>Fast water extraction, professional drying, and careful restoration after leaks, storms, and plumbing failures. Serving Annapolis, Arnold, Severna Park, and nearby communities.</p>
+      <div class="hero-actions">
+        <a href={phoneLink} class="btn btn-primary">Call {phone}</a>
+        <a href="/contact/" class="btn btn-outline">Request Help</a>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Water Damage Services</h2>
+      <p class="section-subtitle">From emergency extraction to structural drying and reconstruction support.</p>
+      <div class="card-grid">
+        {featured.map((s) => (
+          <article class="card">
+            <h3><a href={`/services/${s.slug}/`}>{s.title}</a></h3>
+            <p>{s.shortDesc}</p>
+            <a href={`/services/${s.slug}/`} class="btn btn-outline" style="padding:0.5rem 1rem;font-size:0.9rem;">Learn more</a>
+          </article>
+        ))}
+      </div>
+      <p class="text-center" style="margin-top:2rem;"><a href="/services/" class="btn btn-primary">View All Services</a></p>
+    </div>
+  </section>
+  <section class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Why Call Us After Water Damage</h2>
+      <p class="section-subtitle">Prompt, professional mitigation helps limit damage and secondary issues.</p>
+      <div class="trust-grid">
+        <div class="trust-item"><div class="icon" aria-hidden="true">💧</div><h3>Rapid Extraction</h3><p>Standing water removed so drying can begin as soon as possible.</p></div>
+        <div class="trust-item"><div class="icon" aria-hidden="true">📊</div><h3>Monitored Drying</h3><p>Moisture meters guide the process until materials reach dry standards.</p></div>
+        <div class="trust-item"><div class="icon" aria-hidden="true">🏠</div><h3>Local Response</h3><p>Serving Annapolis and nearby communities with practical scheduling.</p></div>
+        <div class="trust-item"><div class="icon" aria-hidden="true">📋</div><h3>Clear Documentation</h3><p>Photos and moisture readings to support your insurance process.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">What Customers Say</h2>
+      <p class="section-subtitle">Feedback from homeowners we have helped after water events.</p>
+      <div class="review-grid">
+        <div class="review-card"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“A supply line failed overnight. They extracted the water the same morning and had drying equipment running by afternoon.”</blockquote><cite>— Homeowner in Annapolis</cite></div>
+        <div class="review-card"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“Clear explanation of what needed to be removed versus what could be dried. Professional and respectful of our home.”</blockquote><cite>— Resident in Severna Park</cite></div>
+        <div class="review-card"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“Basement flooded after heavy rain. Thorough drying and helpful documentation for our insurance claim.”</blockquote><cite>— Customer in Arnold</cite></div>
+      </div>
+    </div>
+  </section>
+  <section class="section section-alt">
+    <div class="container">
+      <div class="cta-banner">
+        <h2>Water in Your Home?</h2>
+        <p>Call for emergency extraction or send a message describing the situation. We will help you take the next step.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;">
+          <a href={phoneLink} class="btn btn-primary" style="background:white;color:var(--color-secondary);">Call {phone}</a>
+          <a href="/contact/" class="btn btn-outline" style="border-color:white;color:white;">Contact Form</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

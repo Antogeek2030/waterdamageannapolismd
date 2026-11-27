@@ -1,0 +1,28 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const title = 'About Us | Water Damage Restoration Annapolis MD';
+const description = 'Learn about our local Annapolis water damage team. We focus on rapid extraction, monitored drying, and clear communication.';
+const phone = '(410) 555-0188';
+const phoneLink = 'tel:+14105550188';
+---
+<BaseLayout title={title} description={description}>
+  <section class="page-hero"><div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <span>About</span></nav>
+    <h1>About Water Damage Restoration Annapolis MD</h1>
+    <p>Local water damage response built on thorough drying and clear communication.</p>
+  </div></section>
+  <section class="section"><div class="container" style="max-width:800px;">
+    <p>Water Damage Restoration Annapolis MD helps homeowners recover from water events with professional extraction, structural drying, and practical guidance. We serve Annapolis, Arnold, Severna Park, and surrounding communities.</p>
+    <p>Our approach is straightforward: remove the water, dry the structure properly, document conditions, and support the path to repairs. Whether the cause is a burst pipe, appliance failure, or storm intrusion, we focus on limiting damage and secondary issues like mold.</p>
+    <h2>What Guides Our Work</h2>
+    <ul>
+      <li><strong>Speed matters</strong> — Prompt extraction and drying reduce the chance of secondary damage.</li>
+      <li><strong>Measured drying</strong> — Moisture meters guide when materials are truly ready.</li>
+      <li><strong>Clear communication</strong> — You understand the findings and the plan.</li>
+      <li><strong>Local focus</strong> — We know the homes and conditions around Annapolis and surrounding Maryland communities.</li>
+    </ul>
+    <h2>Service Area</h2>
+    <p>We serve Annapolis, Arnold, Severna Park, Crofton, Edgewater, Riva, Parole, Glen Burnie, and nearby communities. If you are unsure whether we cover your address, <a href="/contact/">contact us</a>.</p>
+    <p><a href={phoneLink} class="btn btn-primary">Call {phone}</a> <a href="/contact/" class="btn btn-outline" style="margin-left:0.75rem;">Send a Message</a></p>
+  </div></section>
+</BaseLayout>
